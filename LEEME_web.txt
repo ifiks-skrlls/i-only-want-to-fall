@@ -1,0 +1,13 @@
+I Only Want to Fall 0.12.0 - versión web (HTML5, sin hilos)
+
+Cómo jugar en tu PC:
+1. Descomprime este zip en una carpeta.
+2. Desde esa carpeta, ejecuta:   python3 -m http.server 8000
+   (en Windows: py -m http.server 8000)
+3. Abre en Chrome o Edge:        http://localhost:8000
+
+Controles en PC: WASD o flechas. Impulso con la tecla Espacio o el botón Impulso (abajo a la izquierda).
+Arriba planea, abajo pica. El doble arriba ya no activa el impulso.
+
+En móvil, el zip no se abre directamente: hace falta un hosting estático.
+Rendimiento: en navegador los FPS y la sensación no equivalen a la build Android del Motorola G85.
