@@ -1,4 +1,4 @@
-I Only Want to Fall 0.13.0 - versión web (HTML5, sin hilos)
+I Only Want to Fall 0.14.0 - versión web (HTML5, sin hilos)
 
 Cómo jugar en tu PC:
 1. Descomprime este zip en una carpeta.
@@ -8,6 +8,7 @@ Cómo jugar en tu PC:
 
 Controles en PC: WASD o flechas. Impulso con la tecla Espacio o el botón Impulso (abajo a la izquierda).
 Arriba planea, abajo pica. El doble arriba ya no activa el impulso. El impulso acelera hacia donde apunta la cámara.
+Dos mundos seguidos nunca son del mismo tipo (familia de terreno).
 
 En móvil, el zip no se abre directamente: hace falta un hosting estático.
 Rendimiento: en navegador los FPS y la sensación no equivalen a la build Android del Motorola G85.
