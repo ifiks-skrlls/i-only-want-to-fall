@@ -177,8 +177,8 @@ assert "status.offset_top = 146.0" in hud and "status.offset_bottom = 180.0" in 
 print("HUD: status line clear of Clima/Sonido, the top row and Volver; camera row clear of hint and seed row.")
 
 # 9. Version and source wiring.
-assert 'config/version="0.12.0"' in read("project.godot")
-assert "I ONLY WANT TO FALL  ·  0.12.0" in hud and "Generador 0.10.1" in hud
+assert 'config/version="0.13.0"' in read("project.godot")
+assert "I ONLY WANT TO FALL  ·  0.13.0" in hud and "Generador 0.10.1" in hud
 assert "int(Engine.get_frames_per_second())" in main
 assert "var pitch_input: float = -steering.y if settings.invert_y else steering.y" in main
 assert "turn_rate = lerpf(turn_rate, -steering.x * turn_authority * settings.sensitivity, response)" in main

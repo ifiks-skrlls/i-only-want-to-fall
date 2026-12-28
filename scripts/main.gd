@@ -478,8 +478,8 @@ func _physics_process(delta: float) -> void:
 	var brake: float = maxf(0.0, (-pitch_input - 0.12) / 0.88)
 	boost.update(steering.y, delta)
 	if boost.active():
-		# Only the explicit double-UP changes normal flight. Yaw and collisions remain manual.
-		glide_angle = maxf(glide_angle, -0.16)
+		# The boost adds speed along the current flight direction, the same one the camera looks along
+		# (camera pitch and yaw follow the velocity). It no longer levels the glide toward a fixed heading.
 		speed = minf(BoostScript.TOP_SPEED, speed + BoostScript.ACCEL * delta)
 	elif dive > 0.0:
 		# A regular dive cannot erase momentum already earned by a boost.

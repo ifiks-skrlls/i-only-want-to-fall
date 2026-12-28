@@ -1,5 +1,5 @@
 extends SceneTree
-# Headless smoke test for I Only Want to Fall 0.12.0 (Godot 4.7.2).
+# Headless smoke test for I Only Want to Fall 0.13.0 (Godot 4.7.2).
 # Run: godot --headless --path <project> --script res://tests/smoke_011.gd
 # Prints PASS/FAIL per check and exits 1 on any failure. Restores the player's settings file.
 var failures: Array[String] = []
@@ -180,6 +180,18 @@ func _run() -> void:
 	var remaining_before: float = boost.get("remaining")
 	main.call("_request_boost")
 	check(is_equal_approx(boost.get("remaining"), remaining_before), "boost request during an active boost is ignored")
+	# 0.13.0: the boost follows the flight direction (where the camera looks), not a level heading.
+	# Neutral stick is a steep glide (~-58 degrees); the boost must keep it steep instead of leveling it.
+	main.call("_reset_flight")
+	for i in 30:
+		main.set("stick_value", Vector2.ZERO)
+		await physics_frame
+	main.call("_request_boost")
+	for i in 60:
+		main.set("stick_value", Vector2.ZERO)
+		await physics_frame
+	var boosted_velocity: Vector3 = main.get("velocity")
+	check(boost.call("active") == true and boosted_velocity.y / boosted_velocity.length() < -0.6, "boost keeps the camera's steep direction (dy/v = %.2f)" % (boosted_velocity.y / boosted_velocity.length()))
 	main.call("_reset_flight")
 	settings.set("invert_y", false)
 	main.call("_reset_flight")

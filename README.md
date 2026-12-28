@@ -1,4 +1,6 @@
-# I Only Want to Fall 0.12.0 — impulso con botón y Espacio
+# I Only Want to Fall 0.13.0 — impulso hacia donde apunta la cámara
+
+> **0.13.0.** El impulso acelera en la dirección en la que vuela y mira la cámara. Antes, durante el impulso la trayectoria se nivelaba hacia un rumbo fijo (la pendiente nunca bajaba de unos −9°), así que aunque picaras o apuntaras hacia abajo, el impulso te llevaba casi horizontal. Ahora la pendiente la sigue marcando el joystick, como fuera del impulso. Duración (2,6 s), enfriamiento (1 s), velocidad máxima y aceleración no cambian.
 
 > **0.12.0** (nombre nuevo: «I Only Want to Fall», antes Wingsuit Zen). El impulso ya no se activa con doble arriba. Se activa con el botón **Impulso** (abajo a la izquierda, táctil o ratón) o con la tecla **Espacio** en PC. Mismo impulso, duración y enfriamiento que antes. Tirar hacia arriba durante el impulso sigue cancelándolo.
 
@@ -108,3 +110,4 @@ Ejecutadas en un contenedor Linux con el binario oficial de **Godot 4.7.2 Stable
 - **0.11.0 (reconstruida):** cámaras, ajustes persistentes, fondo planetario detallado y correcciones 1–4.
 - Generador: 0.10.1, sin cambios.
 - **0.12.0:** botón Impulso y tecla Espacio. Se retira el doble arriba. Versión en `project.godot`, HUD y README.
+- **0.13.0:** el impulso ya no nivela la trayectoria hacia un rumbo fijo; acelera en la dirección de vuelo que sigue la cámara. Sin cambios en duración, enfriamiento ni resto de la física. Nueva comprobación en `tests/smoke_011.gd` (45/45) y `tests/check_013.py`.
