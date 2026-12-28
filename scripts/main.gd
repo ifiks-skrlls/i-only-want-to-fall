@@ -250,8 +250,11 @@ func _target_fov(value: float) -> float:
 	return lerpf(87.0, 109.0, smoothstep(125.0, 295.0, value))
 
 func _random_key() -> int:
+	# Consecutive worlds never share a terrain family. Other families may still repeat after one world in between.
+	# Seeds are only drawn here; family_for() and the key encoding are unchanged, so saved seeds stay reproducible.
+	var current_family: int = terrain.family
 	var key: int = SeedKey.encode(randi_range(1, 1000000000), 101)
-	while key == _current_key():
+	while key == _current_key() or TerrainScript.family_for(SeedKey.decode(key), 101) == current_family:
 		key = SeedKey.encode(randi_range(1, 1000000000), 101)
 	return key
 

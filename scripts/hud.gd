@@ -441,7 +441,7 @@ func is_action_area(point: Vector2) -> bool:
 	return seed_overlay.visible or settings_overlay.visible or actions.get_rect().has_point(point) or seed_actions.get_rect().has_point(point) or view_actions.get_rect().has_point(point) or (previous_button.visible and previous_button.get_rect().has_point(point)) or boost_button.get_rect().has_point(point)
 
 func set_telemetry(speed: float, remaining: float, fps: int, progress: float, rescued: bool, seed_value: int, impacts: int, family: String, generator: int) -> void:
-	stats.text = "I ONLY WANT TO FALL  ·  0.13.0\n%04d km/h  |  %04d m restantes  |  %02d FPS\nDescenso %d %%  ·  Semilla %d  ·  Choques %d\n%s · Gen. %s" % [roundi(speed * 3.6), roundi(remaining), fps, roundi(progress * 100.0), seed_value, impacts, family.replace(" · ", "\n"), SeedKey.label_for(generator)]
+	stats.text = "I ONLY WANT TO FALL  ·  0.14.0\n%04d km/h  |  %04d m restantes  |  %02d FPS\nDescenso %d %%  ·  Semilla %d  ·  Choques %d\n%s · Gen. %s" % [roundi(speed * 3.6), roundi(remaining), fps, roundi(progress * 100.0), seed_value, impacts, family.replace(" · ", "\n"), SeedKey.label_for(generator)]
 	status.text = "Choque · retroceso de trayectoria" if rescued else ""
 
 func set_effects_mode(mode: int) -> void:

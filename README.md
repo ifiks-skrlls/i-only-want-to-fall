@@ -1,4 +1,9 @@
-# I Only Want to Fall 0.13.0 — impulso hacia donde apunta la cámara
+# I Only Want to Fall 0.14.0 — mundos distintos seguidos
+
+> **0.14.0.** Dos mundos seguidos nunca son del mismo tipo (familia de terreno). Al pulsar siguiente mundo o al avanzar solo, el nuevo mundo se elige entre las familias distintas a la actual. Una familia puede volver a salir después de un mundo intermedio. Las semillas, los favoritos y la reproducibilidad de cada semilla no cambian.
+
+## Versión 0.13.0
+
 
 > **0.13.0.** El impulso acelera en la dirección en la que vuela y mira la cámara. Antes, durante el impulso la trayectoria se nivelaba hacia un rumbo fijo (la pendiente nunca bajaba de unos −9°), así que aunque picaras o apuntaras hacia abajo, el impulso te llevaba casi horizontal. Ahora la pendiente la sigue marcando el joystick, como fuera del impulso. Duración (2,6 s), enfriamiento (1 s), velocidad máxima y aceleración no cambian.
 
